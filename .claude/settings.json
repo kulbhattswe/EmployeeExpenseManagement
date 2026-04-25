@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__expense-db__record_expense",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-receipt.py\"",
+            "timeout": 10,
+            "statusMessage": "Checking receipt requirement..."
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__expense-db__record_expense",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-total.py\"",
+            "timeout": 15,
+            "statusMessage": "Checking monthly total..."
+          }
+        ]
+      }
+    ]
+  }
+}

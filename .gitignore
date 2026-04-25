@@ -1,0 +1,21 @@
+expenses.db
+sent-emails.jsonl
+.env
+__pycache__/
+venv/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# PII — receipts, email logs, local overrides
+receipts/
+uploads/
+*.jsonl
+*.csv
+.claude/settings.local.json

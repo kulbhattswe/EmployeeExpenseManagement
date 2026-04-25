@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "expense-db": {
+      "command": "python3",
+      "args": [".claude/mcp/expense-db-server.py"],
+      "env": {
+        "EXPENSE_DB_PATH": "expenses.db"
+      }
+    },
+    "email": {
+      "command": "python3",
+      "args": [".claude/mcp/email-server.py"],
+      "env": {
+        "EMAIL_LOG_PATH": "sent-emails.jsonl",
+        "VP_EMAIL": "vp@acme-corp.example.com"
+      }
+    }
+  }
+}
