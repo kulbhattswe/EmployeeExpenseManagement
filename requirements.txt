@@ -1,1 +1,9 @@
+# MCP servers (existing Claude Code integration)
 mcp
+
+# LangGraph expense app
+langgraph>=0.2.28
+langchain-core>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-openai>=0.2.0
+pydantic>=2.0
